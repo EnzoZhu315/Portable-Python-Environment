@@ -1,0 +1,13 @@
+python313.zip
+.
+
+# Uncomment to run site.main() automatically
+.
+python313.zip
+.
+site-packages
+site-packages\win32
+site-packages\win32\lib
+site-packages\Pythonwin
+import site
+
